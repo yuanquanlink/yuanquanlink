@@ -1,105 +1,68 @@
 <div align="center">
 
-# Link-Yuan (袁全)
+# Hi, I'm Link-Yuan 👋
 
-**CS Student @ HUTB · Building AI Agents, Indie Games & Interactive Web**
+<p>
+  <a href="README.md"><b>简体中文</b></a> •
+  <a href="README.en.md"><b>English</b></a>
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/yuanquanlink?style=for-the-badge&logo=github&color=111827)](https://github.com/yuanquanlink)
-[![Public repos](https://img.shields.io/badge/Projects-19-2563eb?style=for-the-badge)](https://github.com/yuanquanlink?tab=repositories)
-[![Website](https://img.shields.io/badge/Website-linkyuan--space.pages.dev-0f766e?style=for-the-badge&logo=cloudflare&logoColor=white)](https://linkyuan-space.pages.dev/)
+<p>
+  <a href="https://linkyuan-space.pages.dev/"><img src="https://img.shields.io/badge/Website-linkyuan--space.pages.dev-2563eb?style=flat-square&logo=cloudflare&logoColor=white" alt="Website" /></a>
+  <a href="https://yuanquanlink.github.io/hutb-study-hub/"><img src="https://img.shields.io/badge/Study%20Hub-9%20Courses-0f766e?style=flat-square" alt="Study Hub" /></a>
+  <a href="https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/"><img src="https://img.shields.io/badge/Live%20Demo-互动皮影-e11d48?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://github.com/yuanquanlink?tab=repositories"><img src="https://img.shields.io/github/followers/yuanquanlink?style=flat-square&logo=github&color=111827" alt="Followers" /></a>
+</p>
 
-<br/>
-
-**[Play Clockwork Post](https://github.com/yuanquanlink/clockwork-post)** · **[WeChat AI Agent](https://github.com/yuanquanlink/wechat-ai-agent)** · **[Agent Hub](https://github.com/yuanquanlink/agent-hub)** · **[HUTB Study Hub](https://yuanquanlink.github.io/hutb-study-hub/)** · **[Shadow Puppet Demo](https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/)**
-
-</div>
-
----
-
-### Start Here
-
-| Audience | Recommended Entry |
-| --- | --- |
-| **Developers / AI Builders** | [**wechat-ai-agent**](https://github.com/yuanquanlink/wechat-ai-agent) (5-layer Agent MVP) · [**agent-hub**](https://github.com/yuanquanlink/agent-hub) (SQLite task hub & approval gates) |
-| **Players & Creative Tech** | [**clockwork-post**](https://github.com/yuanquanlink/clockwork-post) (Godot 4.8 indie game) · [**shadow-puppet-borrow-umbrella**](https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/) (live web demo) |
-| **Students** | [**hutb-study-hub**](https://yuanquanlink.github.io/hutb-study-hub/) — 9 zero-dependency CS/Math/Physics/AI review & quiz sites |
-| **Recruiters / Collaborators** | [**linkyuan-space**](https://linkyuan-space.pages.dev/) · Full project matrix below |
+<p>
+  <b>AI Agent 系统工程 · 独立游戏 · 交互叙事</b><br/>
+  湖南工商大学（HUTB）计算机科学与技术本科在读 · 长沙<br/>
+  聚焦受控的 Agent 基础设施（权限边界、分层记忆、成本治理、健康诊断）<br/>
+  同时用 Godot 4 和原生 Web，把冷冰冰的代码做成能玩、有温度的作品
+</p>
 
 ---
 
-### Flagship Projects
+### ✨ 代表作品
 
-| Project | Description | Stack | Live / Status |
-| --- | --- | --- | --- |
-| [**clockwork-post**](https://github.com/yuanquanlink/clockwork-post) | 《发条邮差：四季八音盒》100% original cozy arcade-racing indie game | Godot 4.8 · GDScript | MIT · Active |
-| [**wechat-ai-agent**](https://github.com/yuanquanlink/wechat-ai-agent) | 5-layer WeChat AI Agent MVP (webhook verify, dedup, debounce, memory, tools) | Python · SQLite · Docker | MIT · Active |
-| [**agent-hub**](https://github.com/yuanquanlink/agent-hub) | Local-first multi-engine AI Agent task hub w/ lease review & SHA-256 approval | Python · SQLite · PS1 | MIT · Active |
-| [**linkyuan-space**](https://github.com/yuanquanlink/linkyuan-space) | Paper-inspired personal website & custom Python static generator | Python · HTML/CSS/JS | [Live Site](https://linkyuan-space.pages.dev/) |
-| [**shadow-puppet-borrow-umbrella**](https://github.com/yuanquanlink/shadow-puppet-borrow-umbrella) | 互动皮影《借伞》interactive traditional Chinese shadow puppetry demo | HTML · CSS · JS | [Play Live](https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/) |
-| [**hutb-study-hub**](https://github.com/yuanquanlink/hutb-study-hub) | 9 standalone interactive HTML study & quiz sites (CS, Math, Physics, AI) | Single-file HTML | [Open Hub](https://yuanquanlink.github.io/hutb-study-hub/) |
-| [**particle-sword**](https://github.com/yuanquanlink/particle-sword) | 御剑 Particle Arsenal — hand-gesture particle-sword desktop app | Electron · JS | MIT |
-| [**qq-notice-relay**](https://github.com/yuanquanlink/qq-notice-relay) | Zero-dependency QQ group notice relay (OneBot 11 / NapCat) | Node.js 24 | MIT |
-| [**muyin-android-demo**](https://github.com/yuanquanlink/muyin-android-demo) | 牧音管家 offline Android interactive demo shell | Android · WebView | Demo |
+| 项目 | 亮点 | 入口 |
+| :--- | :--- | :--- |
+| **the-one-dsh-plugins** | DSH 四大插件套件：受控远程执行、分层记忆、Token/CNY 预算、六层网络诊断 | [源码](https://github.com/yuanquanlink/the-one-dsh-plugins) |
+| **ascii-whale-overlay** | DSH ASCII 鲸鱼氛围层 v3：零模糊、文字级 `Range` 局部避让遮罩（实机验证） | [预览](https://github.com/yuanquanlink/ascii-whale-overlay) |
+| **agent-hub** | 本地优先多引擎 Agent 任务中心：SQLite 队列、租约并发、SHA-256 审批归档 | [源码](https://github.com/yuanquanlink/agent-hub) |
+| **wechat-ai-agent** | 5 层架构微信 AI 机器人 MVP：验签、去重、防抖、记忆、工具、Docker 与 Mock 模式 | [源码](https://github.com/yuanquanlink/wechat-ai-agent) |
+| **clockwork-post** | 《发条邮差：四季八音盒》Godot 4.8 原创治愈向竞速独立游戏 | [源码](https://github.com/yuanquanlink/clockwork-post) |
+| **第一份作品三部曲** | CRT 卡带 / 1984 Blastar / Facemash 浏览器互动叙事系列 | [试玩](https://yuanquanlink.github.io/diyifenzuopin/) · [1984](https://yuanquanlink.github.io/diyifenzuopin-1984/) · [FM](https://yuanquanlink.github.io/diyifenzuopin-facemash/) |
 
 ---
 
-### Interactive Web Series — 《第一份作品》
+### 🧰 技术栈
 
-Three browser-playable interactive storytelling pieces about the origins of personal computing:
-
-- **01** · [**diyifenzuopin**](https://github.com/yuanquanlink/diyifenzuopin) — Late-night CRT & retro cartridge story → **[Play Live](https://yuanquanlink.github.io/diyifenzuopin/)**
-- **02** · [**diyifenzuopin-1984**](https://github.com/yuanquanlink/diyifenzuopin-1984) — 1984 *Blastar* playable room → **[Play Live](https://yuanquanlink.github.io/diyifenzuopin-1984/)**
-- **03** · [**diyifenzuopin-facemash**](https://github.com/yuanquanlink/diyifenzuopin-facemash) — Early dorm-room web prototype → **[Play Live](https://yuanquanlink.github.io/diyifenzuopin-facemash/)**
-
----
-
-### Archived Prototypes & Competition Entries
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**the-one-life**](https://github.com/yuanquanlink/the-one-life) | Pixel-art local-first personal life OS (todos, habits, bookkeeping, PWA) | TypeScript · React · PWA |
-| [**windows-live-island**](https://github.com/yuanquanlink/windows-live-island) | Windows Dynamic Island overlay (notifications, WeChat monitor, Agent events) | C# · WPF · .NET |
-| [**kinetix**](https://github.com/yuanquanlink/kinetix) | AI fitness & posture analysis full-stack (MediaPipe + FastAPI + Taro) | JS · FastAPI · Taro |
-| [**genesis-os**](https://github.com/yuanquanlink/genesis-os) | Local-first AI operating workspace & knowledge-vault prototype | TypeScript · Next.js |
-| [**the-one-mobile**](https://github.com/yuanquanlink/the-one-mobile) | HarmonyOS companion app prototype with device verification docs | ArkTS · HarmonyOS |
-| [**CRAIC-bluetooth-car**](https://github.com/yuanquanlink/CRAIC-bluetooth-car) | Bluetooth all-terrain RC car w/ 3-DOF arm, OLED & GM65 scanner | Arduino · C++ |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,sqlite&perline=8" alt="AI & Backend Stack" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,electron,cs,dotnet,cpp,godot,arduino,git&perline=8" alt="Desktop, Games & Tools" />
+</p>
 
 ---
 
-### Tech Stack
+### 📊 GitHub 统计
 
-**AI & Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=yuanquanlink&show_icons=true&hide_border=true&bg_color=00000000&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanquanlink&layout=compact&hide_border=true&bg_color=00000000&title_color=60a5fa&text_color=94a3b8" alt="Top Languages" />
+</p>
 
-**Web, Mobile & Desktop**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![C#](https://img.shields.io/badge/C%23%20%2F%20WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+<sub>更多项目：
+<a href="https://github.com/yuanquanlink/the-one-life">the-one-life</a> ·
+<a href="https://github.com/yuanquanlink/windows-live-island">windows-live-island</a> ·
+<a href="https://github.com/yuanquanlink/kinetix">kinetix</a> ·
+<a href="https://github.com/yuanquanlink/genesis-os">genesis-os</a> ·
+<a href="https://github.com/yuanquanlink/the-one-mobile">the-one-mobile</a> ·
+<a href="https://github.com/yuanquanlink/particle-sword">particle-sword</a> ·
+<a href="https://github.com/yuanquanlink/qq-notice-relay">qq-notice-relay</a> ·
+<a href="https://github.com/yuanquanlink/CRAIC-bluetooth-car">CRAIC-bluetooth-car</a> ·
+<a href="https://github.com/yuanquanlink/AI-Learning-Journey">AI-Learning-Journey</a>
+</sub>
 
-**Games, Embedded & Tools**  
-![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuanquanlink&show_icons=true&hide_border=true&theme=default" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanquanlink&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>If any project helped or inspired you, consider leaving a ⭐ — it really motivates me to keep building! · <a href="https://github.com/yuanquanlink/AI-Learning-Journey">AI Learning Journey</a></sub>
 </div>
