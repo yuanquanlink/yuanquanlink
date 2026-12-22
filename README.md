@@ -5,7 +5,7 @@
 **CS Student @ HUTB · Building AI Agents, Indie Games & Interactive Web**
 
 [![GitHub followers](https://img.shields.io/github/followers/yuanquanlink?style=for-the-badge&logo=github&color=111827)](https://github.com/yuanquanlink)
-[![Public repos](https://img.shields.io/badge/Public%20Repos-19-2563eb?style=for-the-badge)](https://github.com/yuanquanlink?tab=repositories)
+[![Public repos](https://img.shields.io/badge/Projects-19-2563eb?style=for-the-badge)](https://github.com/yuanquanlink?tab=repositories)
 [![Website](https://img.shields.io/badge/Website-linkyuan--space.pages.dev-0f766e?style=for-the-badge&logo=cloudflare&logoColor=white)](https://linkyuan-space.pages.dev/)
 
 <br/>
@@ -62,7 +62,7 @@ Three browser-playable interactive storytelling pieces about the origins of pers
 | [**kinetix**](https://github.com/yuanquanlink/kinetix) | AI fitness & posture analysis full-stack (MediaPipe + FastAPI + Taro) | JS · FastAPI · Taro |
 | [**genesis-os**](https://github.com/yuanquanlink/genesis-os) | Local-first AI operating workspace & knowledge-vault prototype | TypeScript · Next.js |
 | [**the-one-mobile**](https://github.com/yuanquanlink/the-one-mobile) | HarmonyOS companion app prototype with device verification docs | ArkTS · HarmonyOS |
-| [**CRAIC-blutooth-car**](https://github.com/yuanquanlink/CRAIC-blutooth-car) | Bluetooth all-terrain RC car w/ 3-DOF arm, OLED & GM65 scanner | Arduino · C++ |
+| [**CRAIC-bluetooth-car**](https://github.com/yuanquanlink/CRAIC-bluetooth-car) | Bluetooth all-terrain RC car w/ 3-DOF arm, OLED & GM65 scanner | Arduino · C++ |
 
 ---
 
