@@ -15,15 +15,15 @@
 </p>
 
 <p>
-  <b>AI Agent Systems · Indie Games · Interactive Web</b><br/>
-  CS Student @ Hunan University of Technology and Business (HUTB) · Changsha<br/>
+  <b>CS @ HUTB · Building AI agents & interactive stories · Huawei Cloud Campus Ambassador HCSD 2026</b><br/>
+  Undergrad in Computer Science @ HUTB · Changsha<br/>
   Building constrained Agent infrastructure (permissions, memory, budgets, diagnostics)<br/>
   and crafting playable indie games & interactive stories with Godot 4 and the Web
 </p>
 
 ---
 
-### ✨ Featured Work
+### ✨ Flagship / 代表作
 
 | Project | Highlights | Link |
 | :--- | :--- | :--- |
@@ -33,6 +33,26 @@
 | **wechat-ai-agent** | 5-layer WeChat AI Agent MVP: HMAC verify, dedup, debounce, memory, tools & mock mode | [Repo](https://github.com/yuanquanlink/wechat-ai-agent) |
 | **clockwork-post** | *Clockwork Post: Music Box Seasons* — original cozy arcade racer built in Godot 4.8 | [Repo](https://github.com/yuanquanlink/clockwork-post) |
 | **First Work Trilogy** | Browser-playable retro-computing stories (CRT / 1984 Blastar / Facemash) | [01](https://yuanquanlink.github.io/diyifenzuopin/) · [1984](https://yuanquanlink.github.io/diyifenzuopin-1984/) · [FM](https://yuanquanlink.github.io/diyifenzuopin-facemash/) |
+| **hutb-study-hub** | 9 standalone CS / Math / Physics / AI interactive review sites | [Open](https://yuanquanlink.github.io/hutb-study-hub/) |
+| **shadow-puppet-borrow-umbrella** | Traditional Chinese shadow puppetry interactive web demo | [Play](https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/) |
+| **linkyuan-space** | Personal website source & custom Python static generator | [Live](https://linkyuan-space.pages.dev/) · [Repo](https://github.com/yuanquanlink/linkyuan-space) |
+| **qq-notice-relay** | Zero-dependency Node.js 24 QQ notice relay (OneBot 11 / NapCat) | [Repo](https://github.com/yuanquanlink/qq-notice-relay) |
+| **CRAIC-bluetooth-car** | CRAIC all-terrain RC car (Arduino, 3-DOF arm, OLED & GM65 scanner) | [Repo](https://github.com/yuanquanlink/CRAIC-bluetooth-car) |
+| **the-one-life** | Pixel-art local-first personal life OS PWA | [Repo](https://github.com/yuanquanlink/the-one-life) |
+
+---
+
+### 🧪 Experiments & Archive / 实验与归档
+
+| Repository | Status | Notes |
+| :--- | :--- | :--- |
+| [**particle-sword**](https://github.com/yuanquanlink/particle-sword) | Prototype | Hand-gesture particle-sword desktop app (Electron) |
+| [**muyin-android-demo**](https://github.com/yuanquanlink/muyin-android-demo) | Prototype | Offline Android interactive demo shell |
+| [**genesis-os**](https://github.com/yuanquanlink/genesis-os) | Archive | Local-first AI operating workspace & knowledge-vault prototype |
+| [**kinetix**](https://github.com/yuanquanlink/kinetix) | Archive | AI fitness & posture analysis (Web MediaPipe + FastAPI + Taro) |
+| [**the-one-mobile**](https://github.com/yuanquanlink/the-one-mobile) | Archive | HarmonyOS (ArkTS) companion app prototype |
+| [**windows-live-island**](https://github.com/yuanquanlink/windows-live-island) | Archive | C# / WPF Windows Dynamic Island desktop overlay prototype |
+| [**AI-Learning-Journey**](https://github.com/yuanquanlink/AI-Learning-Journey) | Learning Archive | Notes & logs on Python, LLM APIs, Agents & RAG |
 
 ---
 
@@ -52,17 +72,5 @@
   <img height="158" src="https://github-readme-stats.vercel.app/api?username=yuanquanlink&show_icons=true&hide_border=true&bg_color=00000000&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8" alt="GitHub Stats" />
   <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanquanlink&layout=compact&hide_border=true&bg_color=00000000&title_color=60a5fa&text_color=94a3b8" alt="Top Languages" />
 </p>
-
-<sub>More projects:
-<a href="https://github.com/yuanquanlink/the-one-life">the-one-life</a> ·
-<a href="https://github.com/yuanquanlink/windows-live-island">windows-live-island</a> ·
-<a href="https://github.com/yuanquanlink/kinetix">kinetix</a> ·
-<a href="https://github.com/yuanquanlink/genesis-os">genesis-os</a> ·
-<a href="https://github.com/yuanquanlink/the-one-mobile">the-one-mobile</a> ·
-<a href="https://github.com/yuanquanlink/particle-sword">particle-sword</a> ·
-<a href="https://github.com/yuanquanlink/qq-notice-relay">qq-notice-relay</a> ·
-<a href="https://github.com/yuanquanlink/CRAIC-bluetooth-car">CRAIC-bluetooth-car</a> ·
-<a href="https://github.com/yuanquanlink/AI-Learning-Journey">AI-Learning-Journey</a>
-</sub>
 
 </div>
