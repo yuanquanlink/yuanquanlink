@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <b>AI Agent 系统工程 · 独立游戏 · 交互叙事</b><br/>
+  <b>CS @ HUTB · Building AI agents & interactive stories · 华为云校园大使 HCSD 2026</b><br/>
   湖南工商大学（HUTB）计算机科学与技术本科在读 · 长沙<br/>
   聚焦受控的 Agent 基础设施（权限边界、分层记忆、成本治理、健康诊断）<br/>
   同时用 Godot 4 和原生 Web，把冷冰冰的代码做成能玩、有温度的作品
@@ -23,7 +23,7 @@
 
 ---
 
-### ✨ 代表作品
+### ✨ Flagship / 代表作
 
 | 项目 | 亮点 | 入口 |
 | :--- | :--- | :--- |
@@ -33,6 +33,26 @@
 | **wechat-ai-agent** | 5 层架构微信 AI 机器人 MVP：验签、去重、防抖、记忆、工具、Docker 与 Mock 模式 | [源码](https://github.com/yuanquanlink/wechat-ai-agent) |
 | **clockwork-post** | 《发条邮差：四季八音盒》Godot 4.8 原创治愈向竞速独立游戏 | [源码](https://github.com/yuanquanlink/clockwork-post) |
 | **第一份作品三部曲** | CRT 卡带 / 1984 Blastar / Facemash 浏览器互动叙事系列 | [试玩](https://yuanquanlink.github.io/diyifenzuopin/) · [1984](https://yuanquanlink.github.io/diyifenzuopin-1984/) · [FM](https://yuanquanlink.github.io/diyifenzuopin-facemash/) |
+| **hutb-study-hub** | 9 门课程零依赖单页 HTML 复习与刷题站合集 | [打开](https://yuanquanlink.github.io/hutb-study-hub/) |
+| **shadow-puppet-borrow-umbrella** | 互动皮影《借伞》V0 传统文化浏览器交互体验 | [试玩](https://yuanquanlink.github.io/shadow-puppet-borrow-umbrella/) |
+| **linkyuan-space** | 个人网站源码与自定义 Python 静态构建 | [线上](https://linkyuan-space.pages.dev/) · [源码](https://github.com/yuanquanlink/linkyuan-space) |
+| **qq-notice-relay** | 零 npm 依赖 Node.js 24 QQ 群通知转发器（OneBot 11 / NapCat） | [源码](https://github.com/yuanquanlink/qq-notice-relay) |
+| **CRAIC-bluetooth-car** | CRAIC 全地形小车挑战赛作品（Arduino + 三自由度机械臂 + OLED + GM65） | [源码](https://github.com/yuanquanlink/CRAIC-bluetooth-car) |
+| **the-one-life** | 像素风个人生活工作台 PWA（待办、习惯、记账、本地备份） | [源码](https://github.com/yuanquanlink/the-one-life) |
+
+---
+
+### 🧪 Experiments & Archive / 实验与归档
+
+| 仓库 | 状态 | 说明 |
+| :--- | :--- | :--- |
+| [**particle-sword**](https://github.com/yuanquanlink/particle-sword) | 原型 | 御剑 Particle Arsenal（Electron 手势粒子桌面应用） |
+| [**muyin-android-demo**](https://github.com/yuanquanlink/muyin-android-demo) | 原型 | 牧音管家离线 Android 交互演示壳 |
+| [**genesis-os**](https://github.com/yuanquanlink/genesis-os) | 归档 | 本地优先 AI 工作台与知识库原型 |
+| [**kinetix**](https://github.com/yuanquanlink/kinetix) | 归档 | 体序智练（Web MediaPipe + FastAPI + Taro 微信小程序） |
+| [**the-one-mobile**](https://github.com/yuanquanlink/the-one-mobile) | 归档 | HarmonyOS（ArkTS）移动端伴侣应用原型 |
+| [**windows-live-island**](https://github.com/yuanquanlink/windows-live-island) | 归档 | C# / WPF Windows 灵动岛桌面浮窗原型 |
+| [**AI-Learning-Journey**](https://github.com/yuanquanlink/AI-Learning-Journey) | 学习归档 | Python、LLM API、Agent 与 RAG 学习日志 |
 
 ---
 
@@ -52,17 +72,5 @@
   <img height="158" src="https://github-readme-stats.vercel.app/api?username=yuanquanlink&show_icons=true&hide_border=true&bg_color=00000000&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8" alt="GitHub Stats" />
   <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanquanlink&layout=compact&hide_border=true&bg_color=00000000&title_color=60a5fa&text_color=94a3b8" alt="Top Languages" />
 </p>
-
-<sub>更多项目：
-<a href="https://github.com/yuanquanlink/the-one-life">the-one-life</a> ·
-<a href="https://github.com/yuanquanlink/windows-live-island">windows-live-island</a> ·
-<a href="https://github.com/yuanquanlink/kinetix">kinetix</a> ·
-<a href="https://github.com/yuanquanlink/genesis-os">genesis-os</a> ·
-<a href="https://github.com/yuanquanlink/the-one-mobile">the-one-mobile</a> ·
-<a href="https://github.com/yuanquanlink/particle-sword">particle-sword</a> ·
-<a href="https://github.com/yuanquanlink/qq-notice-relay">qq-notice-relay</a> ·
-<a href="https://github.com/yuanquanlink/CRAIC-bluetooth-car">CRAIC-bluetooth-car</a> ·
-<a href="https://github.com/yuanquanlink/AI-Learning-Journey">AI-Learning-Journey</a>
-</sub>
 
 </div>
